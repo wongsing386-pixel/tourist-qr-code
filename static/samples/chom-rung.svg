@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    <linearGradient id="crsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d3557"/>
+      <stop offset="65%" stop-color="#e76f51"/>
+      <stop offset="100%" stop-color="#ffd166"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#crsky)"/>
+  <path d="M0 510 Q320 400 640 480 T1200 450 L1200 720 L0 720 Z" fill="#264653"/>
+  <rect x="480" y="445" width="240" height="100" fill="#d97706"/>
+  <polygon points="525,445 600,205 675,445" fill="#fbbf24"/>
+  <line x1="600" y1="150" x2="600" y2="210" stroke="#fef3c7" stroke-width="8"/>
+  <rect x="44" y="44" width="490" height="54" rx="27" fill="#1d3557" opacity="0.72"/>
+  <text x="289" y="79" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#fef3c7">วัดพระธาตุจอมรุ่ง • Phra That Chom Rung</text>
+</svg>

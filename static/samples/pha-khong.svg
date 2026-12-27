@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    <linearGradient id="cavesky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b263b"/>
+      <stop offset="100%" stop-color="#415a77"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#cavesky)"/>
+  <path d="M0 540 L1200 540 L1200 720 L0 720 Z" fill="#0077b6"/>
+  <path d="M120 720 Q160 200 600 170 Q1040 200 1080 720 L920 720 Q880 300 600 280 Q320 300 280 720 Z" fill="#2b2d42"/>
+  <!-- Stalactites -->
+  <polygon points="430,280 455,390 480,280" fill="#495057"/>
+  <polygon points="560,275 585,410 610,275" fill="#6c757d"/>
+  <polygon points="710,285 735,385 760,285" fill="#495057"/>
+  <!-- Light beam & stream -->
+  <ellipse cx="600" cy="600" rx="280" ry="65" fill="#90e0ef" opacity="0.55"/>
+  <rect x="44" y="44" width="510" height="54" rx="27" fill="#0d1b2a" opacity="0.75"/>
+  <text x="299" y="79" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#e0fbfc">ถ้ำผาโขง (ถ้ำน้ำลอด) • Tham Pha Khong</text>
+</svg>

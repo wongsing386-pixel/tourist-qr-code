@@ -249,6 +249,193 @@ SAMPLE_PLACES = [
             }
         ],
     },
+    {
+        "slug": "tham-pha-khong",
+        "name_th": "ถ้ำผาโขง (ถ้ำน้ำลอด)",
+        "name_en": "Tham Pha Khong (Tham Nam Lot)",
+        "category_th": "ธรรมชาติและถ้ำ",
+        "category_en": "Nature & Cave",
+        "summary_th": "ถ้ำหินปูนโบราณขนาดใหญ่ในเขตอุทยานแห่งชาติดอยหลวง มีหินงอกหินย้อยและธารน้ำไหลผ่านตลอดปี เดินทะลุอีกฝั่งได้",
+        "summary_en": "A grand ancient limestone cave in Doi Luang National Park with stalactites, stalagmites, and a year-round stream flowing through.",
+        "description_th": (
+            "ถ้ำผาโขง หรือที่ชาวบ้านเรียกว่า 'ถ้ำน้ำลอด' ตั้งอยู่ที่บ้านปางเกาะทราย หมู่ 6 ตำบลป่าหุ่ง อำเภอพาน "
+            "อยู่ในเขตอุทยานแห่งชาติดอยหลวง เป็นถ้ำหินปูนโบราณขนาดใหญ่ที่มีโพรงกว้าง ภายในมีหินงอกหินย้อยงดงาม "
+            "และมีลำธารน้ำใสไหลผ่านตลอดปี สามารถเดินลอดทะลุออกไปยังอีกฝั่งหนึ่งของภูเขาได้\n\n"
+            "🎨 ข้อมูลอ้างอิงสำหรับศิลปิน:\n"
+            "• จุดเด่นทางสายตา: โพรงถ้ำหินปูนขนาดใหญ่ หน้าผาสูงชัน แสงธรรมชาติที่ส่องลอดปากถ้ำกระทบผิวน้ำและหินงอกหินย้อย\n"
+            "• โทนสีและแสง: แสงเงาคอนทราสต์จัด (Chiaroscuro) โทนสีหินเทา-น้ำตาลตัดกับเงาสะท้อนสีฟ้าอมเขียวของสายน้ำ"
+        ),
+        "description_en": (
+            "Tham Pha Khong (locally known as Tham Nam Lot) is located at Ban Pang Ko Sai, Pa Hung Subdistrict, Phan District, "
+            "within Doi Luang National Park. This ancient limestone cavern features dramatic stalactites and a clear stream running year-round.\n\n"
+            "🎨 Artist Reference Notes:\n"
+            "• Visual Focus: Towering limestone cliffs, cavern arches, and shafts of daylight reflecting off the stream.\n"
+            "• Palette & Light: Strong chiaroscuro contrast between deep slate rock shadows and cool turquoise water reflections."
+        ),
+        "address_th": "บ้านปางเกาะทราย หมู่ 6 ตำบลป่าหุ่ง อำเภอพาน จังหวัดเชียงราย 57120",
+        "address_en": "Ban Pang Ko Sai, Moo 6, Pa Hung Subdistrict, Phan District, Chiang Rai 57120",
+        "hours_th": "เปิดทุกวัน 08:00 – 16:30 น. (แนะนำเตรียมไฟฉาย)",
+        "hours_en": "Daily 08:00 AM – 04:30 PM (flashlight recommended)",
+        "fee_th": "เข้าชมฟรี",
+        "fee_en": "Free admission",
+        "latitude": 19.5550,
+        "longitude": 99.6450,
+        "images": [
+            {
+                "image_url": "/static/samples/pha-khong.svg",
+                "caption_th": "ปากถ้ำผาโขงและธารน้ำลอด",
+                "caption_en": "Tham Pha Khong cavern entrance and stream",
+            }
+        ],
+    },
+    {
+        "slug": "huai-pa-sit-reservoir",
+        "name_th": "อ่างเก็บน้ำห้วยป่าสิทธิ์",
+        "name_en": "Huai Pa Sit Reservoir",
+        "category_th": "ธรรมชาติและอ่างเก็บน้ำ",
+        "category_en": "Nature & Reservoir",
+        "summary_th": "อ่างเก็บน้ำกลางหุบเขาในตำบลป่าหุ่ง บรรยากาศเงียบสงบ ลมเย็น เหมาะแก่การชมวิวพระอาทิตย์ตกและวาดภาพทิวทัศน์",
+        "summary_en": "A tranquil mountain-ringed reservoir in Pa Hung Subdistrict offering cool breezes, calm reflections, and scenic sunset views.",
+        "description_th": (
+            "อ่างเก็บน้ำห้วยป่าสิทธิ์ (หรืออ่างเก็บน้ำห้วยป่าสิก) เป็นแหล่งน้ำสำคัญของชุมชนในตำบลป่าหุ่ง อำเภอพาน "
+            "อยู่โซนเดียวกับเส้นทางไปถ้ำผาโขง โอบล้อมด้วยทิวเขาและป่าไม้เขียวขจี บรรยากาศเงียบสงบเหมาะแก่การมาพักผ่อนรับลมเย็นและชมวิวธรรมชาติ\n\n"
+            "🎨 ข้อมูลอ้างอิงสำหรับศิลปิน:\n"
+            "• จุดเด่นทางสายตา: ผืนน้ำกว้างที่สะท้อนเงาภูเขาและก้อนเมฆ พร้อมแนวสันอ่างและทิวไม้ริมฝั่ง\n"
+            "• โทนสีและบรรยากาศ: ภาพทิวทัศน์แนวนอน (Landscape) โทนสีฟ้า-เขียว-ทองยามเย็น ให้ความรู้สึกสงบและโล่งกว้าง"
+        ),
+        "description_en": (
+            "Huai Pa Sit Reservoir in Pa Hung Subdistrict serves local agriculture while offering a peaceful lakeside retreat "
+            "surrounded by forested hills near the Tham Pha Khong route.\n\n"
+            "🎨 Artist Reference Notes:\n"
+            "• Visual Focus: Wide mirror-like water reflecting surrounding hills and clouds.\n"
+            "• Palette & Mood: Expansive landscape composition with serene blues, forest greens, and warm sunset reflections."
+        ),
+        "address_th": "ตำบลป่าหุ่ง อำเภอพาน จังหวัดเชียงราย 57120",
+        "address_en": "Pa Hung Subdistrict, Phan District, Chiang Rai 57120",
+        "hours_th": "เปิดเข้าชมได้ตลอดวัน (แนะนำช่วงเช้าหรือเย็น)",
+        "hours_en": "Open all day (best at sunrise or sunset)",
+        "fee_th": "เข้าชมฟรี",
+        "fee_en": "Free admission",
+        "latitude": 19.5620,
+        "longitude": 99.6720,
+        "images": [
+            {
+                "image_url": "/static/samples/huai-pa-sit.svg",
+                "caption_th": "ทิวทัศน์อ่างเก็บน้ำห้วยป่าสิทธิ์",
+                "caption_en": "Scenic view of Huai Pa Sit Reservoir",
+            }
+        ],
+    },
+    {
+        "slug": "wat-phra-that-chom-chaeng",
+        "name_th": "วัดพระธาตุจอมแจ้ง (อ.พาน)",
+        "name_en": "Wat Phra That Chom Chaeng (Phan)",
+        "category_th": "วัดและโบราณสถาน",
+        "category_en": "Temple & Heritage",
+        "summary_th": "วัดบนยอดดอยป่าซางที่สูงที่สุดในอำเภอพาน (~1,350 ฟุต) ครูบาเจ้าศรีวิชัยเคยมาบูรณะ พร้อมจุดชมวิว 360 องศา",
+        "summary_en": "Perched atop Doi Pa Sang—the highest temple in Phan District—restored by Kruba Srivichai in 1929 with 360-degree valley views.",
+        "description_th": (
+            "วัดพระธาตุจอมแจ้งตั้งอยู่บนยอดดอยป่าซาง บ้านร่องบอน หมู่ 12 ตำบลม่วงคำ อำเภอพาน ถือเป็นวัดที่ตั้งอยู่สูงที่สุดในอำเภอพาน "
+            "(ประมาณ 1,350 ฟุตจากระดับน้ำทะเล) ภายในองค์พระธาตุบรรจุพระบรมสารีริกธาตุ และเป็นวัดโบราณที่ครูบาเจ้าศรีวิชัยเคยมาเป็นประธานบูรณะเมื่อปี พ.ศ. 2472 "
+            "บนยอดดอยสามารถชมวิวทิวทัศน์เมืองพานได้รอบทิศ 360 องศา\n\n"
+            "🎨 ข้อมูลอ้างอิงสำหรับศิลปิน:\n"
+            "• จุดเด่นทางสายตา: องค์พระธาตุและบันไดนาคบนยอดดอยสูง พร้อมทิวทัศน์ทะเลหมอกยามเช้าและทุ่งนาเบื้องล่าง\n"
+            "• โทนสีและแสง: แสงยามรุ่งอรุณ (สมชื่อ 'จอมแจ้ง') สีทองของพระธาตุตัดกับม่านหมอกสีขาวอมฟ้า"
+        ),
+        "description_en": (
+            "Wat Phra That Chom Chaeng sits atop Doi Pa Sang in Muang Kham Subdistrict, the highest temple in Phan District (~1,350 ft). "
+            "Restored by revered monk Kruba Srivichai in 1929, it offers panoramic 360-degree views of the surrounding valley.\n\n"
+            "🎨 Artist Reference Notes:\n"
+            "• Visual Focus: Hilltop pagoda and staircase overlooking morning mist and distant plains.\n"
+            "• Palette & Light: Dawn light ('Chom Chaeng') illuminating golden spires above cool misty blue valleys."
+        ),
+        "address_th": "บ้านร่องบอน หมู่ 12 ตำบลม่วงคำ อำเภอพาน จังหวัดเชียงราย 57120",
+        "address_en": "Ban Rong Bon, Moo 12, Muang Kham Subdistrict, Phan District, Chiang Rai 57120",
+        "hours_th": "เปิดทุกวัน 06:00 – 18:00 น.",
+        "hours_en": "Daily 06:00 AM – 06:00 PM",
+        "fee_th": "เข้าชมฟรี",
+        "fee_en": "Free admission",
+        "latitude": 19.4950,
+        "longitude": 99.7420,
+        "images": [],
+    },
+    {
+        "slug": "wat-phra-that-chom-rung",
+        "name_th": "วัดพระธาตุจอมรุ่ง",
+        "name_en": "Wat Phra That Chom Rung",
+        "category_th": "วัดและโบราณสถาน",
+        "category_en": "Temple & Heritage",
+        "summary_th": "พระธาตุเก่าแก่ในตำบลแม่เย็น สร้างราว พ.ศ. 1837 บรรจุพระเกศาธาตุ และได้รับการบูรณะโดยครูบาเจ้าศรีวิชัย",
+        "summary_en": "An ancient pagoda in Mae Yen Subdistrict founded around 1294 CE and restored by Kruba Srivichai in 1931.",
+        "description_th": (
+            "วัดพระธาตุจอมรุ่งตั้งอยู่ที่ตำบลแม่เย็น อำเภอพาน ตามตำนานระบุว่าสร้างขึ้นราวปี พ.ศ. 1837 โดยเจ้าเมืองภูกามยาว "
+            "เพื่อบรรจุเส้นพระเกศาของพระพุทธเจ้า ต่อมาได้รับการบูรณะโดยครูบาเจ้าศรีวิชัยในปี พ.ศ. 2474 นับเป็นอีกหนึ่งพระธาตุคู่บ้านคู่เมืองของอำเภอพาน\n\n"
+            "🎨 ข้อมูลอ้างอิงสำหรับศิลปิน:\n"
+            "• จุดเด่นทางสายตา: องค์พระธาตุเจดีย์ทรงล้านนาโบราณท่ามกลางบรรยากาศเงียบสงบของชุมชนชนบทและทิวเขา\n"
+            "• โทนสีและแสง: แสงเช้าอันอบอุ่น (สมชื่อ 'จอมรุ่ง') ให้โทนสีทอง-ส้มอ่อนตัดกับสีเขียวของต้นไม้"
+        ),
+        "description_en": (
+            "Located in Mae Yen Subdistrict, Wat Phra That Chom Rung is a historic Lanna pagoda traditionally dated to 1294 CE "
+            "and later restored by Kruba Srivichai in 1931.\n\n"
+            "🎨 Artist Reference Notes:\n"
+            "• Visual Focus: Classic Lanna pagoda silhouette framed by quiet rural greenery and hills.\n"
+            "• Palette & Light: Early morning sunrise glow ('Chom Rung') with soft amber and gold highlights."
+        ),
+        "address_th": "ตำบลแม่เย็น อำเภอพาน จังหวัดเชียงราย 57280",
+        "address_en": "Mae Yen Subdistrict, Phan District, Chiang Rai 57280",
+        "hours_th": "เปิดทุกวัน 06:00 – 18:00 น.",
+        "hours_en": "Daily 06:00 AM – 06:00 PM",
+        "fee_th": "เข้าชมฟรี",
+        "fee_en": "Free admission",
+        "latitude": 19.42653,
+        "longitude": 99.73221,
+        "images": [
+            {
+                "image_url": "/static/samples/chom-rung.svg",
+                "caption_th": "องค์พระธาตุจอมรุ่งยามรุ่งอรุณ",
+                "caption_en": "Phra That Chom Rung at dawn",
+            }
+        ],
+    },
+    {
+        "slug": "wat-phra-that-sam-duang",
+        "name_th": "วัดพระธาตุสามดวง (พระเจดีย์สามองค์)",
+        "name_en": "Wat Phra That Sam Duang (Three Pagodas)",
+        "category_th": "วัดและโบราณสถาน",
+        "category_en": "Temple & Heritage",
+        "summary_th": "โบราณสถานอายุกว่า 700 ปีในตำบลป่าหุ่ง โดดเด่นด้วยองค์พระเจดีย์เก่าแก่ 3 องค์ตั้งลดหลั่นบนเนินเขา",
+        "summary_en": "A 700-year-old heritage site in Pa Hung Subdistrict featuring three ancient pagodas arranged along a gentle hillside.",
+        "description_th": (
+            "วัดพระธาตุสามดวงตั้งอยู่ที่ตำบลป่าหุ่ง อำเภอพาน เดิมเป็นวัดร้างโบราณอายุไม่ต่ำกว่า 700 ปี "
+            "จุดเด่นคือมีองค์พระธาตุ (พระเจดีย์) เก่าแก่ 3 องค์ตั้งลดหลั่นกันบนเนินสูง ห่างกันองค์ละประมาณ 100–200 เมตร "
+            "เชื่อว่าบรรจุอัฐิธาตุของพระอรหันต์ และมีประเพณีสรงน้ำพระธาตุเดือน 9 เป็งเป็นประจำทุกปี\n\n"
+            "🎨 ข้อมูลอ้างอิงสำหรับศิลปิน:\n"
+            "• จุดเด่นทางสายตา: องค์เจดีย์โบราณ 3 องค์เรียงตัวลดหลั่นเป็นจังหวะ (Rhythm & Perspective) บนเนินป่าเขียวขจี\n"
+            "• โทนสีและพื้นผิว: พื้นผิวอิฐเก่าและปูนโบราณสีน้ำตาลอมส้ม-เทา ตัดกับต้นไม้ใหญ่รอบเนินเขา"
+        ),
+        "description_en": (
+            "Wat Phra That Sam Duang in Pa Hung Subdistrict is a 700-year-old ancient temple site distinguished by three historic "
+            "pagodas stepped along a forested ridge.\n\n"
+            "🎨 Artist Reference Notes:\n"
+            "• Visual Focus: Three ancient pagodas creating natural depth and visual rhythm across the hillside.\n"
+            "• Palette & Texture: Weathered brick and aged stucco tones set against lush woodland greens."
+        ),
+        "address_th": "บ้านป่าหุ่ง หมู่ 1 / ศาลาวังโค้ง หมู่ 14 ตำบลป่าหุ่ง อำเภอพาน จังหวัดเชียงราย 57120",
+        "address_en": "Pa Hung Subdistrict, Phan District, Chiang Rai 57120",
+        "hours_th": "เปิดทุกวัน 06:00 – 18:00 น.",
+        "hours_en": "Daily 06:00 AM – 06:00 PM",
+        "fee_th": "เข้าชมฟรี",
+        "fee_en": "Free admission",
+        "latitude": 19.569367,
+        "longitude": 99.696333,
+        "images": [
+            {
+                "image_url": "/static/samples/sam-duang.svg",
+                "caption_th": "องค์พระธาตุทั้ง 3 องค์บนเนินเขา",
+                "caption_en": "Three ancient pagodas on the hillside",
+            }
+        ],
+    },
 ]
 
 
