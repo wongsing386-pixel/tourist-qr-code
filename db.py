@@ -436,6 +436,46 @@ SAMPLE_PLACES = [
             }
         ],
     },
+    {
+        "slug": "doi-hua-ngom-rice-fields",
+        "name_th": "วิวทุ่งนา ดอยหัวง้ม",
+        "name_en": "Doi Hua Ngom Rice Fields",
+        "category_th": "ธรรมชาติและวิถีชีวิต",
+        "category_en": "Nature & Countryside",
+        "summary_th": "ทัศนียภาพทุ่งนาผืนใหญ่โอบล้อมเชิงดอยหัวง้ม (ดอยด้วน) โซนตำบลเวียงห้าว อำเภอพาน เปลี่ยนสีสวยงามตามฤดูกาล",
+        "summary_en": "Expansive rice paddies stretching beneath the distinctive Doi Hua Ngom ridge in Wiang Hao, Phan District, shifting from emerald green to harvest gold.",
+        "description_th": (
+            "ดอยหัวง้ม (หรือดอยด้วน) เป็นแนวเขาเอกลักษณ์ทางทิศตะวันออกของอำเภอพาน โซนตำบลเวียงห้าว "
+            "บริเวณที่ราบเชิงดอยโอบล้อมด้วยทุ่งนาผืนใหญ่ของเกษตรกรในพื้นที่ ในช่วงฤดูฝน (ก.ค.–ต.ค.) ทุ่งนาจะเขียวขจีตัดกับสายหมอกยามเช้า "
+            "และในช่วงปลายฝนต้นหนาว (พ.ย.) จะเปลี่ยนเป็นสีเหลืองทองอร่าม งดงามด้วยวิถีชีวิตชนบทล้านนาอันเงียบสงบ\n\n"
+            "🎨 ข้อมูลอ้างอิงสำหรับศิลปิน:\n"
+            "• จุดเด่นทางสายตา: เส้นขอบฟ้าของยอดดอยหัวง้มที่ทอดยาวตัดกับผืนนาสี่เหลี่ยมและกระท่อมกลางทุ่ง\n"
+            "• โทนสีตามฤดูกาล: ฤดูฝนใช้โทนสีเขียวสด-เขียวมรกต (Emerald/Lime) ตัดฟ้าใส ส่วนฤดูเก็บเกี่ยวใช้โทนสีเหลืองทอง-น้ำตาลอบอุ่น"
+        ),
+        "description_en": (
+            "Doi Hua Ngom (also known locally as Doi Duan) rises east of Phan town near Wiang Hao Subdistrict, "
+            "framed by sweeping community rice paddies. From July to October the fields glow vibrant green beneath morning mist, "
+            "turning golden yellow by November during harvest season.\n\n"
+            "🎨 Artist Reference Notes:\n"
+            "• Visual Focus: Distinctive flat-crested mountain silhouette rising behind geometric rice paddies and wooden field huts.\n"
+            "• Seasonal Palette: Lush emerald and lime greens in rainy season; warm golden ochre and amber during harvest."
+        ),
+        "address_th": "โซนตำบลเวียงห้าว อำเภอพาน จังหวัดเชียงราย 57120",
+        "address_en": "Wiang Hao Subdistrict area, Phan District, Chiang Rai 57120",
+        "hours_th": "เปิดชมได้ตลอดวัน (แสงสวยสุดช่วง 06:30–08:30 น. และ 16:30–18:00 น.)",
+        "hours_en": "Open all day (best light 06:30–08:30 AM & 04:30–06:00 PM)",
+        "fee_th": "เข้าชมฟรี",
+        "fee_en": "Free admission",
+        "latitude": 19.5263,
+        "longitude": 99.8541,
+        "images": [
+            {
+                "image_url": "/static/samples/doi-hua-ngom.svg",
+                "caption_th": "วิวทุ่งนาและแนวเขาดอยหัวง้ม",
+                "caption_en": "Rice paddies with Doi Hua Ngom mountain backdrop",
+            }
+        ],
+    },
 ]
 
 
