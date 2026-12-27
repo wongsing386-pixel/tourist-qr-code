@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d3557"/>
+      <stop offset="65%" stop-color="#457b9d"/>
+      <stop offset="100%" stop-color="#a8dadc"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#sky3)"/>
+  <path d="M0 460 Q280 340 580 430 T1200 390 L1200 720 L0 720 Z" fill="#2b4c5e"/>
+  <path d="M0 540 L1200 540 L1200 720 L0 720 Z" fill="#6c757d"/>
+  <!-- Red Gate Pillars -->
+  <rect x="260" y="210" width="44" height="330" fill="#c1121f"/>
+  <rect x="896" y="210" width="44" height="330" fill="#c1121f"/>
+  <rect x="210" y="210" width="780" height="34" rx="8" fill="#780000" stroke="#ffd166" stroke-width="4"/>
+  <rect x="240" y="275" width="720" height="22" rx="6" fill="#9e2a2b"/>
+  <!-- Walkway -->
+  <polygon points="480,540 720,540 840,720 360,720" fill="#adb5bd"/>
+  <rect x="44" y="44" width="420" height="54" rx="27" fill="#1d3557" opacity="0.7"/>
+  <text x="254" y="79" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#f1faee">ซุ้มประตูและขุนเขา • Mountain View</text>
+</svg>

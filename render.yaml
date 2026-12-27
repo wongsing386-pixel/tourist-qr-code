@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: tourist-qr-code
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python3 server.py
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: ADMIN_PASSWORD
+        generateValue: true

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b4332"/>
+      <stop offset="55%" stop-color="#2d6a4f"/>
+      <stop offset="100%" stop-color="#52b788"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#caf0f8"/>
+      <stop offset="50%" stop-color="#90e0ef"/>
+      <stop offset="100%" stop-color="#0096c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#sky)"/>
+  <path d="M0 440 Q280 310 560 410 T1200 380 L1200 720 L0 720 Z" fill="#1b4332" opacity="0.85"/>
+  <path d="M0 490 Q350 400 700 470 T1200 440 L1200 720 L0 720 Z" fill="#081c15" opacity="0.6"/>
+  <!-- Limestone tiers -->
+  <rect x="380" y="210" width="440" height="320" rx="28" fill="#495057" opacity="0.65"/>
+  <path d="M440 210 C455 310, 445 410, 470 530 L730 530 C715 410, 745 310, 760 210 Z" fill="url(#water)"/>
+  <path d="M465 280 Q600 300 735 280" stroke="#ffffff" stroke-width="8" fill="none" opacity="0.65"/>
+  <path d="M455 365 Q600 390 745 365" stroke="#ffffff" stroke-width="10" fill="none" opacity="0.7"/>
+  <path d="M445 455 Q600 485 755 455" stroke="#ffffff" stroke-width="12" fill="none" opacity="0.75"/>
+  <!-- Pool -->
+  <ellipse cx="600" cy="585" rx="420" ry="95" fill="#0077b6" opacity="0.85"/>
+  <ellipse cx="600" cy="570" rx="340" ry="58" fill="#90e0ef" opacity="0.5"/>
+  <ellipse cx="600" cy="540" rx="190" ry="28" fill="#ffffff" opacity="0.55"/>
+  <!-- Foliage -->
+  <circle cx="170" cy="250" r="140" fill="#2d6a4f" opacity="0.9"/>
+  <circle cx="290" cy="290" r="110" fill="#40916c" opacity="0.9"/>
+  <circle cx="1020" cy="260" r="150" fill="#2d6a4f" opacity="0.9"/>
+  <circle cx="890" cy="310" r="110" fill="#40916c" opacity="0.9"/>
+  <!-- Badge -->
+  <rect x="44" y="44" width="380" height="54" rx="27" fill="#081c15" opacity="0.65"/>
+  <text x="234" y="79" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#d8f3dc">น้ำตกปูแกง • Pu Kaeng Waterfall</text>
+</svg>

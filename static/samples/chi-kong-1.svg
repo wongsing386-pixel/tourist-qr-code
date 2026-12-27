@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    <linearGradient id="sunset" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d0814"/>
+      <stop offset="55%" stop-color="#9e2a2b"/>
+      <stop offset="100%" stop-color="#e09f3e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#sunset)"/>
+  <!-- Mountains -->
+  <path d="M0 500 L260 320 L520 470 L820 290 L1200 480 L1200 720 L0 720 Z" fill="#335c67" opacity="0.8"/>
+  <path d="M0 560 L1200 560 L1200 720 L0 720 Z" fill="#540b0e"/>
+  <!-- Chinese Shrine Roof -->
+  <path d="M290 360 Q600 260 910 360 L860 390 L340 390 Z" fill="#9e2a2b" stroke="#ffd166" stroke-width="6"/>
+  <path d="M350 305 Q600 220 850 305 L810 335 L390 335 Z" fill="#b51724" stroke="#ffd166" stroke-width="5"/>
+  <!-- Red Pillars -->
+  <rect x="380" y="390" width="32" height="170" fill="#d62828"/>
+  <rect x="500" y="390" width="32" height="170" fill="#d62828"/>
+  <rect x="668" y="390" width="32" height="170" fill="#d62828"/>
+  <rect x="788" y="390" width="32" height="170" fill="#d62828"/>
+  <!-- Golden Center -->
+  <circle cx="600" cy="455" r="46" fill="#ffd166" opacity="0.9"/>
+  <rect x="572" y="485" width="56" height="75" rx="14" fill="#e09f3e"/>
+  <!-- Lanterns -->
+  <circle cx="340" cy="415" r="18" fill="#fcbf49"/>
+  <circle cx="860" cy="415" r="18" fill="#fcbf49"/>
+  <rect x="44" y="44" width="390" height="54" rx="27" fill="#1d090c" opacity="0.65"/>
+  <text x="239" y="79" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#fff3b0">ศาลเจ้าจี้กง • Chi Kong Shrine</text>
+</svg>

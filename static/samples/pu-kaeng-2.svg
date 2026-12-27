@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b3954"/>
+      <stop offset="100%" stop-color="#2d6a4f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg2)"/>
+  <circle cx="960" cy="150" r="70" fill="#ffe66d" opacity="0.85"/>
+  <path d="M0 470 Q300 350 620 440 T1200 410 L1200 720 L0 720 Z" fill="#1b4332"/>
+  <path d="M0 540 Q340 480 680 550 T1200 520 L1200 720 L0 720 Z" fill="#081c15"/>
+  <!-- Trail path -->
+  <path d="M520 720 Q560 600 620 530 Q660 480 690 455 L730 460 Q700 500 680 550 Q650 620 670 720 Z" fill="#d4a373"/>
+  <!-- Trees -->
+  <polygon points="220,250 140,480 300,480" fill="#40916c"/>
+  <polygon points="320,290 250,500 390,500" fill="#52b788"/>
+  <polygon points="940,270 860,490 1020,490" fill="#40916c"/>
+  <rect x="44" y="44" width="420" height="54" rx="27" fill="#081c15" opacity="0.65"/>
+  <text x="254" y="79" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#d8f3dc">เส้นทางศึกษาธรรมชาติ • Nature Trail</text>
+</svg>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin • ระบบจัดการแหล่งท่องเที่ยวและ QR Code</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="/" class="brand">
+        <span class="brand-icon">QR</span>
+        <span data-i18n="adminTitle">ระบบจัดการแหล่งท่องเที่ยวและ QR Code</span>
+      </a>
+      <div class="nav-actions">
+        <div class="lang-toggle" aria-label="Language">
+          <button type="button" data-lang="th" class="active">TH</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <a href="/" class="btn btn-outline btn-sm" data-i18n="homeBtn">หน้าแรก</a>
+        <button id="logoutBtn" class="btn btn-danger btn-sm" style="display:none;" data-i18n="logoutBtn">ออกจากระบบ</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container admin-wrap">
+    <!-- Login View -->
+    <section id="loginSection" class="login-card" style="display:none;">
+      <h2 style="margin-top:0;" data-i18n="loginTitle">เข้าสู่ระบบผู้ดูแล (Admin)</h2>
+      <p style="color:var(--text-muted);font-size:0.92rem;" data-i18n="loginHint">กรอกรหัสผ่านผู้ดูแลระบบเพื่อเพิ่ม แก้ไข และสร้าง QR Code</p>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="loginPassword" data-i18n="passwordLabel">รหัสผ่าน</label>
+          <input id="loginPassword" type="password" required autocomplete="current-password" placeholder="••••••••" />
+        </div>
+        <div id="loginError" style="color:var(--danger);font-size:0.86rem;margin-bottom:10px;display:none;"></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;" data-i18n="loginBtn">เข้าสู่ระบบ</button>
+      </form>
+      <p style="margin-top:14px;font-size:0.8rem;color:var(--text-muted);">
+        Default password: <code>admin1234</code> (ตั้งค่าใหม่ได้ผ่าน env <code>ADMIN_PASSWORD</code>)
+      </p>
+    </section>
+
+    <!-- Dashboard View -->
+    <section id="dashboardSection" class="admin-grid" style="display:none;">
+      <!-- Left: Place list -->
+      <aside class="panel">
+        <div class="panel-header">
+          <h2 data-i18n="placesList">รายการสถานที่</h2>
+          <button id="addNewBtn" class="btn btn-primary btn-sm" data-i18n="addNewBtn">+ เพิ่มสถานที่ใหม่</button>
+        </div>
+        <div id="adminPlaceList" class="admin-place-list"></div>
+      </aside>
+
+      <!-- Right: Editor -->
+      <div class="panel">
+        <div class="panel-header">
+          <h2 id="editorHeading" data-i18n="createTitle">เพิ่มสถานที่ใหม่</h2>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a id="previewLinkBtn" href="#" target="_blank" class="btn btn-outline btn-sm" style="display:none;" data-i18n="previewBtn">ดูหน้าจริง</a>
+            <button id="openQrBtn" type="button" class="btn btn-primary btn-sm" style="display:none;" data-i18n="qrBtn">สร้าง QR Code</button>
+          </div>
+        </div>
+
+        <form id="placeForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="name_th">ชื่อสถานที่ (ภาษาไทย) *</label>
+              <input id="name_th" required placeholder="เช่น อุทยานแห่งชาติน้ำตกปูแกง" />
+            </div>
+            <div class="form-group">
+              <label for="name_en">Place Name (English) *</label>
+              <input id="name_en" required placeholder="e.g. Pu Kaeng Waterfall" />
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="slug">URL Slug (ภาษาอังกฤษ ไม่มีเว้นวรรค)</label>
+              <input id="slug" placeholder="pu-kaeng-waterfall" />
+            </div>
+            <div class="form-group">
+              <label for="category_th">หมวดหมู่ (ไทย) / Category (EN)</label>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+                <input id="category_th" placeholder="ธรรมชาติและน้ำตก" />
+                <input id="category_en" placeholder="Nature & Waterfall" />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="summary_th">คำโปรยสั้นๆ (ไทย)</label>
+              <textarea id="summary_th" rows="2"></textarea>
+            </div>
+            <div class="form-group">
+              <label for="summary_en">Short Summary (English)</label>
+              <textarea id="summary_en" rows="2"></textarea>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="description_th">รายละเอียด / ประวัติ (ไทย)</label>
+              <textarea id="description_th" rows="5"></textarea>
+            </div>
+            <div class="form-group">
+              <label for="description_en">Full Description / History (English)</label>
+              <textarea id="description_en" rows="5"></textarea>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="address_th">ที่อยู่ (ไทย)</label>
+              <input id="address_th" />
+            </div>
+            <div class="form-group">
+              <label for="address_en">Address (English)</label>
+              <input id="address_en" />
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="hours_th">เวลาเปิด-ปิด (ไทย)</label>
+              <input id="hours_th" placeholder="เปิดทุกวัน 08:00 – 16:30 น." />
+            </div>
+            <div class="form-group">
+              <label for="hours_en">Opening Hours (English)</label>
+              <input id="hours_en" placeholder="Daily 08:00 AM – 04:30 PM" />
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fee_th">ค่าเข้าชม (ไทย)</label>
+              <input id="fee_th" placeholder="เข้าชมฟรี" />
+            </div>
+            <div class="form-group">
+              <label for="fee_en">Admission Fee (English)</label>
+              <input id="fee_en" placeholder="Free admission" />
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="latitude">Latitude (ละติจูด)</label>
+              <input id="latitude" type="number" step="any" value="19.4422" required />
+            </div>
+            <div class="form-group">
+              <label for="longitude">Longitude (ลองจิจูด)</label>
+              <input id="longitude" type="number" step="any" value="99.6964" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label data-i18n="mapPickerHint">คลิกบนแผนที่เพื่อปักหมุดพิกัดอัตโนมัติ</label>
+            <div id="adminMap" class="map-box" style="height:240px;"></div>
+          </div>
+
+          <div style="display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;margin-top:16px;">
+            <button id="deletePlaceBtn" type="button" class="btn btn-danger" style="display:none;" data-i18n="deleteBtn">ลบสถานที่</button>
+            <button type="submit" class="btn btn-primary" style="margin-left:auto;" data-i18n="saveBtn">บันทึกข้อมูล</button>
+          </div>
+        </form>
+
+        <!-- Image Manager (shown when editing an existing place) -->
+        <div id="photosSection" style="display:none;margin-top:24px;padding-top:20px;border-top:1px solid var(--border);">
+          <h3 style="margin:0 0 12px;" data-i18n="photosHeading">รูปภาพสถานที่</h3>
+          <form id="uploadForm" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+            <input id="photoFiles" type="file" accept="image/*" multiple required />
+            <button type="submit" class="btn btn-outline btn-sm" data-i18n="uploadBtn">อัปโหลดรูปภาพ</button>
+          </form>
+          <div id="adminImagesGrid" class="admin-images-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- QR Code Modal -->
+  <div id="qrModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="panel-header">
+        <h3 data-i18n="qrModalTitle">QR Code สำหรับพิมพ์ป้าย</h3>
+        <button id="qrCloseBtn" type="button" class="btn btn-outline btn-sm" data-i18n="closeBtn">ปิด</button>
+      </div>
+      <div class="form-group">
+        <label for="qrBaseUrl" data-i18n="qrBaseUrlLabel">โดเมน/URL หลัก (ใช้ IP เครื่องเพื่อสแกนทดสอบด้วยมือถือได้)</label>
+        <input id="qrBaseUrl" type="url" />
+      </div>
+      <div id="qrTargetUrl" style="font-size:0.8rem;color:var(--text-muted);word-break:break-all;"></div>
+      <div id="qrPreviewBox" class="qr-preview-box"></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;">
+        <button id="downloadPngBtn" type="button" class="btn btn-primary btn-sm" data-i18n="downloadPng">ดาวน์โหลด PNG (พร้อมชื่อป้าย)</button>
+        <button id="downloadSvgBtn" type="button" class="btn btn-outline btn-sm" data-i18n="downloadSvg">ดาวน์โหลด SVG</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+  <script src="/static/js/i18n.js"></script>
+  <script src="/static/js/admin.js"></script>
+</body>
+</html>
