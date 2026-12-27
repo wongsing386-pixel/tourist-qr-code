@@ -95,6 +95,160 @@ SAMPLE_PLACES = [
             },
         ],
     },
+    {
+        "slug": "wat-phra-that-chom-wae",
+        "name_th": "วัดพระธาตุจอมแว่",
+        "name_en": "Wat Phra That Chom Wae",
+        "category_th": "วัดและโบราณสถาน",
+        "category_en": "Temple & Heritage",
+        "summary_th": "ปูชนียสถานคู่บ้านคู่เมืองพาน 1 ในพระธาตุ 9 จอมของเชียงราย บนเนินเขาที่มองเห็นทิวทัศน์เมืองพาน",
+        "summary_en": "One of Chiang Rai's sacred Nine Chom pagodas, perched on a hilltop overlooking Phan District.",
+        "description_th": (
+            "วัดพระธาตุจอมแว่เป็นปูชนียสถานเก่าแก่คู่บ้านคู่เมืองอำเภอพาน และเป็น 1 ในพระธาตุ 9 จอมของจังหวัดเชียงราย "
+            "สร้างขึ้นในสมัยพญางำเมือง เจ้าเมืองภูกามยาว ราวปี พ.ศ. 1837 คำว่า 'แว่' ในภาษาเหนือแปลว่า 'แวะ' "
+            "มีความเชื่อว่าหากใครได้แวะมากราบไหว้จะแคล้วคลาดปลอดภัยและเป็นสิริมงคล\n\n"
+            "🎨 ข้อมูลอ้างอิงสำหรับศิลปิน:\n"
+            "• จุดเด่นทางสายตา: องค์เจดีย์ทรงล้านนาสีทองอร่ามตัดกับท้องฟ้าและแนวทิวเขารอบเมืองพาน\n"
+            "• โทนสีและแสง: สีทองเปล่งประกาย (Gold/Ochre) ตัดกับสีครามของท้องฟ้าและสีเขียวเข้มของต้นไม้ แสงช่วงเช้าหรือเย็นก่อนพระอาทิตย์ตกจะให้เงาทอดยาวและขับสีทองของพระธาตุได้งดงามที่สุด"
+        ),
+        "description_en": (
+            "Wat Phra That Chom Wae is an ancient landmark of Phan District and one of Chiang Rai's revered Nine Chom pagodas, "
+            "dating back to King Ngam Mueang around 1294 CE. In Northern Thai dialect, 'Wae' means 'to stop by,' symbolizing safe journeys.\n\n"
+            "🎨 Artist Reference Notes:\n"
+            "• Visual Focus: Golden Lanna-style chedi rising above the hillside against wide mountain horizons.\n"
+            "• Palette & Light: Warm gold/ochre tones contrasting with sky blue and deep forest greens; golden-hour sunlight enhances the metallic luster."
+        ),
+        "address_th": "ตำบลเมืองพาน อำเภอพาน จังหวัดเชียงราย 57120",
+        "address_en": "Mueang Phan Subdistrict, Phan District, Chiang Rai 57120",
+        "hours_th": "เปิดทุกวัน 06:00 – 18:00 น.",
+        "hours_en": "Daily 06:00 AM – 06:00 PM",
+        "fee_th": "เข้าชมฟรี",
+        "fee_en": "Free admission",
+        "latitude": 19.568868,
+        "longitude": 99.741580,
+        "images": [
+            {
+                "image_url": "/static/samples/chom-wae.svg",
+                "caption_th": "องค์พระธาตุจอมแว่สีทองบนเนินเขา",
+                "caption_en": "Golden Phra That Chom Wae chedi on the hilltop",
+            }
+        ],
+    },
+    {
+        "slug": "wat-huai-sai-khao",
+        "name_th": "วัดห้วยทรายขาว (วัดทรายขาว)",
+        "name_en": "Wat Huai Sai Khao (Wat Sai Khao)",
+        "category_th": "วัดและพุทธศิลป์",
+        "category_en": "Temple & Buddhist Art",
+        "summary_th": "วัดริมถนนพหลโยธินที่โดดเด่นด้วยงานพุทธศิลป์ร่วมสมัยและประติมากรรมปูนปั้นสีสันสดใสวิจิตรตระการตา",
+        "summary_en": "A vibrant roadside temple along Phahonyothin Road famed for its colorful contemporary Buddhist art and intricate stucco reliefs.",
+        "description_th": (
+            "วัดห้วยทรายขาวตั้งอยู่ริมถนนพหลโยธิน ตำบลทรายขาว อำเภอพาน เป็นวัดที่มีเอกลักษณ์โดดเด่นด้านงานพุทธศิลป์ร่วมสมัย "
+            "ทั้งซุ้มประตู อุโบสถ และประติมากรรมปูนปั้นที่ผสมผสานลวดลายอันวิจิตรและสีสันสดใสสะดุดตาผู้สัญจรผ่านไปมา\n\n"
+            "🎨 ข้อมูลอ้างอิงสำหรับศิลปิน:\n"
+            "• จุดเด่นทางสายตา: ลวดลายปูนปั้นสามมิติ ซุ้มประตู และหลังคาซ้อนชั้นที่มีรายละเอียดประณีต\n"
+            "• โทนสีและองค์ประกอบ: สีสดตัดกันชัดเจน (แดงชาด ทอง เขียวมรกต ขาว) เหมาะกับงานวาดที่เน้นรายละเอียดลวดลายไทย-ร่วมสมัยและความจัดจ้านของสี"
+        ),
+        "description_en": (
+            "Located along Phahonyothin Road in Sai Khao Subdistrict, Wat Huai Sai Khao stands out for its striking contemporary "
+            "Buddhist architecture, ornate gates, and richly detailed stucco sculptures.\n\n"
+            "🎨 Artist Reference Notes:\n"
+            "• Visual Focus: High-relief stucco motifs, layered temple roofs, and intricate decorative guardians.\n"
+            "• Palette & Composition: Bold, saturated colors (vermilion, gold, emerald, crisp white) ideal for detailed architectural illustration."
+        ),
+        "address_th": "ตำบลทรายขาว อำเภอพาน จังหวัดเชียงราย 57120",
+        "address_en": "Sai Khao Subdistrict, Phan District, Chiang Rai 57120",
+        "hours_th": "เปิดทุกวัน 07:00 – 17:30 น.",
+        "hours_en": "Daily 07:00 AM – 05:30 PM",
+        "fee_th": "เข้าชมฟรี",
+        "fee_en": "Free admission",
+        "latitude": 19.641967,
+        "longitude": 99.739500,
+        "images": [
+            {
+                "image_url": "/static/samples/huai-sai-khao.svg",
+                "caption_th": "งานพุทธศิลป์และสถาปัตยกรรมสีสันสดใส",
+                "caption_en": "Vibrant contemporary temple architecture",
+            }
+        ],
+    },
+    {
+        "slug": "huai-sai-khao-hot-spring",
+        "name_th": "บ่อน้ำร้อนห้วยทรายขาว",
+        "name_en": "Huai Sai Khao Hot Spring",
+        "category_th": "ธรรมชาติและสุขภาพ",
+        "category_en": "Nature & Wellness",
+        "summary_th": "แหล่งท่องเที่ยวเชิงสุขภาพธรรมชาติ ริมถนนพหลโยธิน เหมาะสำหรับแวะแช่เท้าผ่อนคลายท่ามกลางบรรยากาศไอน้ำอุ่น",
+        "summary_en": "A relaxing natural mineral hot spring along Phahonyothin Road, popular for soothing foot baths and misty morning views.",
+        "description_th": (
+            "บ่อน้ำร้อนห้วยทรายขาวตั้งอยู่บริเวณตำบลทรายขาว อำเภอพาน เป็นน้ำพุร้อนธรรมชาติที่มีแร่ธาตุและอุณหภูมิอุ่นสบาย "
+            "นักท่องเที่ยวนิยมแวะพักผ่อนแช่เท้าเพื่อคลายความเมื่อยล้าจากการเดินทาง ท่ามกลางสวนและต้นไม้ร่มรื่น\n\n"
+            "🎨 ข้อมูลอ้างอิงสำหรับศิลปิน:\n"
+            "• จุดเด่นทางสายตา: ไอน้ำอุ่นที่ลอยเอื่อยเหนือผิวน้ำสีฟ้าใส ตัดกับแนวโขดหินและต้นไม้สีเขียวรอบสระ\n"
+            "• โทนสีและบรรยากาศ: แสงนุ่มนวลฟุ้ง (Soft Atmospheric Mist) โทนสีฟ้าอมเขียวและสีหินธรรมชาติ เหมาะกับภาพสีน้ำหรือภาพบรรยากาศยามเช้า"
+        ),
+        "description_en": (
+            "Huai Sai Khao Hot Spring in Sai Khao Subdistrict offers natural mineral-rich thermal waters where travelers stop "
+            "to soak their feet and unwind amidst shaded gardens.\n\n"
+            "🎨 Artist Reference Notes:\n"
+            "• Visual Focus: Gentle rising steam over clear turquoise-tinted water framed by natural stones and foliage.\n"
+            "• Palette & Mood: Soft atmospheric mist, cool aqua water against warm stone textures—ideal for watercolor or morning light studies."
+        ),
+        "address_th": "ตำบลทรายขาว อำเภอพาน จังหวัดเชียงราย 57120",
+        "address_en": "Sai Khao Subdistrict, Phan District, Chiang Rai 57120",
+        "hours_th": "เปิดทุกวัน 07:00 – 18:00 น.",
+        "hours_en": "Daily 07:00 AM – 06:00 PM",
+        "fee_th": "เข้าชมฟรี (มีค่าบริการพื้นที่ส่วนบุคคล/ห้องอาบน้ำเพิ่มเติมตามจุด)",
+        "fee_en": "Free entry (optional private bath fees apply)",
+        "latitude": 19.675565,
+        "longitude": 99.740066,
+        "images": [
+            {
+                "image_url": "/static/samples/hot-spring.svg",
+                "caption_th": "บ่อน้ำพุร้อนธรรมชาติและไอน้ำอุ่น",
+                "caption_en": "Natural thermal spring with rising mist",
+            }
+        ],
+    },
+    {
+        "slug": "wat-rong-lot-museum",
+        "name_th": "วัดร้องหลอด (พิพิธภัณฑ์บ้านโบราณ)",
+        "name_en": "Wat Rong Lot (Ancient Lanna House Museum)",
+        "category_th": "วัฒนธรรมและแหล่งเรียนรู้",
+        "category_en": "Culture & Heritage Museum",
+        "summary_th": "ศูนย์การเรียนรู้วิถีชีวิตและภูมิปัญญาล้านนา ชมเรือนไม้โบราณภาคเหนือและเครื่องใช้พื้นบ้านในอดีต",
+        "summary_en": "A Lanna cultural learning center featuring a traditional Northern Thai wooden house and preserved local heritage artifacts.",
+        "description_th": (
+            "วัดร้องหลอดตั้งอยู่ในตำบลเมืองพาน เป็นชุมชนท่องเที่ยวเชิงวัฒนธรรมที่มี 'พิพิธภัณฑ์บ้านโบราณ' "
+            "เรือนไม้สักทรงล้านนาที่รวบรวมเครื่องมือทำมาหากิน เครื่องจักสาน และข้าวของเครื่องใช้ในวิถีชีวิตชาวเหนือในอดีต "
+            "เพื่อให้คนรุ่นใหม่และนักท่องเที่ยวได้เรียนรู้รากเหง้าท้องถิ่น\n\n"
+            "🎨 ข้อมูลอ้างอิงสำหรับศิลปิน:\n"
+            "• จุดเด่นทางสายตา: สถาปัตยกรรมเรือนไม้โบราณ หลังคาจั่วล้านนา หน้าต่างไม้ และลวดลายพื้นผิวไม้เก่า\n"
+            "• โทนสีและพื้นผิว: โทนสีเอิร์ธโทนอบอุ่น (น้ำตาลไม้สัก สีดินเผา สีผ้าทอพื้นเมือง) เน้นแสงเงาที่ส่องผ่านระเบียงไม้และวิถีชีวิตชุมชน"
+        ),
+        "description_en": (
+            "Wat Rong Lot in Mueang Phan Subdistrict hosts the Ancient House Museum, a preserved Northern Thai teakwood house "
+            "displaying traditional farming tools, woven crafts, and everyday Lanna household artifacts.\n\n"
+            "🎨 Artist Reference Notes:\n"
+            "• Visual Focus: Traditional Lanna gable roofs, weathered teakwood planks, carved wooden shutters, and folk artifacts.\n"
+            "• Palette & Texture: Warm earth tones (aged teak brown, terracotta, woven natural fibers) with rich chiaroscuro porch lighting."
+        ),
+        "address_th": "ตำบลเมืองพาน อำเภอพาน จังหวัดเชียงราย 57120",
+        "address_en": "Mueang Phan Subdistrict, Phan District, Chiang Rai 57120",
+        "hours_th": "เปิดทุกวัน 08:30 – 16:30 น.",
+        "hours_en": "Daily 08:30 AM – 04:30 PM",
+        "fee_th": "เข้าชมฟรี",
+        "fee_en": "Free admission",
+        "latitude": 19.552360,
+        "longitude": 99.762500,
+        "images": [
+            {
+                "image_url": "/static/samples/rong-lot.svg",
+                "caption_th": "เรือนไม้โบราณล้านนา วัดร้องหลอด",
+                "caption_en": "Traditional Lanna wooden house at Wat Rong Lot",
+            }
+        ],
+    },
 ]
 
 
