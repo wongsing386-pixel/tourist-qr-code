@@ -476,6 +476,47 @@ SAMPLE_PLACES = [
             }
         ],
     },
+    {
+        "slug": "tham-pha-yao",
+        "name_th": "ถ้ำผายาว (บ้านดงเจริญ)",
+        "name_en": "Tham Pha Yao Cave (Ban Dong Charoen)",
+        "category_th": "ธรรมชาติและถ้ำ",
+        "category_en": "Nature & Cave",
+        "summary_th": "ถ้ำธรรมชาติขนาดใหญ่ในเขต ต.ม่วงคำ อ.พาน มีบันไดขึ้น 331 ขั้น โถงถ้ำสูงเท่าตึก 5 ชั้น และ 'ราชินีหินย้อย' สีขาวระยิบระยับ",
+        "summary_en": "A grand mountain cave in Muang Kham, Phan District, reached via 331 steps, featuring a 5-story cavern hall and the glittering white 'Queen of Stalactites'.",
+        "description_th": (
+            "ถ้ำผายาวตั้งอยู่ที่บ้านดงเจริญ หมู่ 13 ตำบลม่วงคำ อำเภอพาน ในเขตอุทยานแห่งชาติดอยหลวง "
+            "การเดินทางเข้าชมต้องเดินขึ้นบันได 331 ขั้นท่ามกลางป่าไม้ร่มรื่น เมื่อเข้าสู่ภายในจะพบโถงถ้ำขนาดใหญ่คล้ายท้องพระโรง "
+            "(สูงเทียบเท่าตึก 5 ชั้น) พร้อมหินงอกหินย้อยรูปร่างแปลกตา เช่น ช้าง ม้า พญานาค และไฮไลต์สำคัญ 'ราชินีหินย้อย' "
+            "หินย้อยเนื้อสีขาวขนาดใหญ่ที่มีผลึกแร่ระยิบระยับคล้ายเพชรเมื่อกระทบแสงไฟ\n\n"
+            "🎨 ข้อมูลอ้างอิงสำหรับศิลปิน:\n"
+            "• จุดเด่นทางสายตา: ราชินีหินย้อยสีขาวนวลท่ามกลางโถงถ้ำมืดสนิท และลำแสงไฟฉายที่สาดกระทบผลึกหิน\n"
+            "• โทนสีและแสง: แสงตัดกันสูง (High Contrast) โทนสีดำ-เทาเข้มของผนังถ้ำขับให้หินย้อยสีขาวอมครีมดูเรืองแสงโดดเด่น"
+        ),
+        "description_en": (
+            "Tham Pha Yao Cave lies in Ban Dong Charoen, Muang Kham Subdistrict, Phan District, within Doi Luang National Park. "
+            "Visitors climb 331 shaded forest steps to enter a vast 5-story-high cavern hall adorned with natural formations "
+            "and its centerpiece, the 'Queen of Stalactites'—a massive white formation sparkling with mineral crystals.\n\n"
+            "🎨 Artist Reference Notes:\n"
+            "• Visual Focus: The luminous white Queen of Stalactites emerging from deep cavern darkness under dramatic beam light.\n"
+            "• Palette & Light: High-contrast chiaroscuro—deep charcoal cavern walls framing creamy white crystalline textures."
+        ),
+        "address_th": "บ้านดงเจริญ หมู่ 13 ตำบลม่วงคำ อำเภอพาน จังหวัดเชียงราย 57120",
+        "address_en": "Ban Dong Charoen, Moo 13, Muang Kham Subdistrict, Phan District, Chiang Rai 57120",
+        "hours_th": "เปิดทุกวัน 08:00 – 16:30 น. (แนะนำเตรียมไฟฉายและรองเท้าเดินป่า)",
+        "hours_en": "Daily 08:00 AM – 04:30 PM (flashlight & sturdy shoes recommended)",
+        "fee_th": "เข้าชมฟรี",
+        "fee_en": "Free admission",
+        "latitude": 19.4803135,
+        "longitude": 99.6910491,
+        "images": [
+            {
+                "image_url": "/static/samples/pha-yao.svg",
+                "caption_th": "ถ้ำผายาวและราชินีหินย้อย ต.ม่วงคำ",
+                "caption_en": "Tham Pha Yao Cave and the Queen of Stalactites",
+            }
+        ],
+    },
 ]
 
 

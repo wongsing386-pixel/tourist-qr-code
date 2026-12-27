@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    <linearGradient id="pysky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#101820"/>
+      <stop offset="100%" stop-color="#2c3e50"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#fff8e7" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#101820" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#pysky)"/>
+  <circle cx="600" cy="350" r="320" fill="url(#glow)"/>
+  <!-- Cave Walls -->
+  <path d="M0 0 L280 0 Q190 360 260 720 L0 720 Z" fill="#1b2631"/>
+  <path d="M1200 0 L920 0 Q1010 360 940 720 L1200 720 Z" fill="#1b2631"/>
+  <!-- Queen of Stalactites (ราชินีหินย้อย) -->
+  <polygon points="530,80 600,440 670,80" fill="#f8f9fa" opacity="0.92"/>
+  <polygon points="560,80 600,390 640,80" fill="#ffffff"/>
+  <polygon points="400,60 435,280 470,60" fill="#adb5bd" opacity="0.8"/>
+  <polygon points="730,70 765,300 800,70" fill="#adb5bd" opacity="0.8"/>
+  <!-- Stalagmites -->
+  <polygon points="520,720 600,480 680,720" fill="#dee2e6" opacity="0.85"/>
+  <polygon points="360,720 420,560 480,720" fill="#6c757d"/>
+  <polygon points="720,720 780,550 840,720" fill="#6c757d"/>
+  <rect x="44" y="44" width="520" height="54" rx="27" fill="#0d1b2a" opacity="0.78"/>
+  <text x="304" y="79" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#fff8e7">ถ้ำผายาว (ราชินีหินย้อย) • Tham Pha Yao</text>
+</svg>
