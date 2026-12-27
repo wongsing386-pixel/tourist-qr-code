@@ -37,6 +37,11 @@ CREATE TABLE IF NOT EXISTS public.place_images (
 
 CREATE INDEX IF NOT EXISTS idx_place_images_place_id ON public.place_images(place_id);
 
+-- Grant table & sequence access to service_role (and authenticated/anon if needed)
+GRANT ALL ON TABLE public.places TO service_role;
+GRANT ALL ON TABLE public.place_images TO service_role;
+GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA public TO service_role;
+
 -- 3. Create public Storage bucket for attraction photos
 INSERT INTO storage.buckets (id, name, public)
 VALUES ('place-images', 'place-images', true)
