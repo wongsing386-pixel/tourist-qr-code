@@ -66,27 +66,46 @@ img {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  height: 64px;
+  gap: 10px;
+  min-height: 60px;
+  padding: 8px 0;
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   font-weight: 700;
-  font-size: 1.05rem;
+  font-size: 1.02rem;
+  min-width: 0;
+}
+
+.brand span:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .brand-icon {
-  width: 36px;
-  height: 36px;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
   border-radius: 10px;
   background: var(--primary);
   color: #fff;
   display: grid;
   place-items: center;
-  font-size: 1.1rem;
+  font-size: 1.02rem;
+}
+
+@media (max-width: 480px) {
+  .brand {
+    font-size: 0.9rem;
+  }
+  .btn-sm {
+    padding: 6px 9px;
+    font-size: 0.78rem;
+  }
 }
 
 .nav-actions {

@@ -167,16 +167,24 @@
   }
 
   async function loadPlace() {
+    const container = document.getElementById("placeContainer");
     const slug = getSlugFromPath();
     if (!slug) {
       renderPlace();
       return;
     }
-    const res = await fetch(`/api/places/${encodeURIComponent(slug)}`);
-    if (res.ok) {
-      const data = await res.json();
-      currentPlace = data.place;
-    } else {
+    if (container) {
+      container.innerHTML = `<div class="panel empty-state">${I18N.lang === "en" ? "Loading attraction info..." : "กำลังโหลดข้อมูลสถานที่และแผนที่..."}</div>`;
+    }
+    try {
+      const res = await fetch(`/api/places/${encodeURIComponent(slug)}`);
+      if (res.ok) {
+        const data = await res.json();
+        currentPlace = data.place;
+      } else {
+        currentPlace = null;
+      }
+    } catch {
       currentPlace = null;
     }
     renderPlace();
