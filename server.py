@@ -11,6 +11,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, unquote, urlparse
 
 import db
+import supabase_client
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 TEMPLATES_DIR = os.path.join(BASE_DIR, "templates")
@@ -290,10 +291,19 @@ class TouristQRHandler(BaseHTTPRequestHandler):
 
         for ext, payload in pending_files:
             new_name = f"{uuid.uuid4().hex}{ext}"
-            dest = os.path.join(UPLOADS_DIR, new_name)
-            with open(dest, "wb") as f:
-                f.write(payload)
-            img = db.add_place_image(place_id, f"/uploads/{new_name}", caption_th, caption_en)
+            if supabase_client.is_enabled():
+                mime_type, _ = mimetypes.guess_type(new_name)
+                public_url = supabase_client.storage_upload(
+                    f"places/{place_id}/{new_name}",
+                    payload,
+                    mime_type or "application/octet-stream",
+                )
+                img = db.add_place_image(place_id, public_url, caption_th, caption_en)
+            else:
+                dest = os.path.join(UPLOADS_DIR, new_name)
+                with open(dest, "wb") as f:
+                    f.write(payload)
+                img = db.add_place_image(place_id, f"/uploads/{new_name}", caption_th, caption_en)
             saved_images.append(img)
 
         return self.send_json(201, {"images": saved_images})
@@ -353,9 +363,11 @@ class TouristQRHandler(BaseHTTPRequestHandler):
 def main():
     db.init_db()
     lan_ip = get_lan_ip()
+    storage_mode = "Supabase Postgres + Storage" if supabase_client.is_enabled() else "Local SQLite + uploads/"
     server = ThreadingHTTPServer((HOST, PORT), TouristQRHandler)
     print("=" * 60)
     print("  Tourist QR Code System is running!")
+    print(f"  Storage    : {storage_mode}")
     print(f"  Local URL  : http://localhost:{PORT}")
     print(f"  LAN URL    : http://{lan_ip}:{PORT}  (for phone QR scan test)")
     print(f"  Admin URL  : http://localhost:{PORT}/admin")

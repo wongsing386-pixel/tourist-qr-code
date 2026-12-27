@@ -2,21 +2,30 @@
 
 ระบบเก็บข้อมูลแหล่งท่องเที่ยวพร้อมแผนที่ รูปภาพ ข้อความ (รองรับภาษาไทย / อังกฤษ) และหน้า Admin สำหรับจัดการข้อมูลและสร้างป้าย QR Code
 
-## การใช้งาน (Quick Start)
+- **รันบนเครื่อง (Local):** ใช้ฐานข้อมูล SQLite (`data/places.db`) และเก็บรูปใน `uploads/` อัตโนมัติ
+- **รันออนไลน์ (Production / Render):** เชื่อมต่อ **Supabase Postgres + Supabase Storage** เมื่อกำหนดค่า `SUPABASE_URL` และ `SUPABASE_SERVICE_ROLE_KEY` พร้อมระบบบีบอัดรูปอัตโนมัติก่อนอัปโหลด
 
-ไม่ต้องติดตั้ง Package เพิ่มเติม ใช้ Python 3 ที่มีในเครื่องได้ทันที:
+## การใช้งานบนเครื่อง (Quick Start)
 
 ```bash
 python3 server.py
 ```
 
-จากนั้นเปิดเบราว์เซอร์ไปที่:
 - **หน้าแรก (สำหรับนักท่องเที่ยว):** `http://localhost:8000`
-- **หน้า Admin (จัดการสถานที่ + สร้าง QR Code):** `http://localhost:8000/admin`
-- **รหัสผ่าน Admin เริ่มต้น:** `admin1234` (เปลี่ยนได้โดยตั้ง `ADMIN_PASSWORD=yourpass python3 server.py`)
+- **หน้า Admin:** `http://localhost:8000/admin` (รหัสผ่านเริ่มต้น `admin1234`)
 
-## ทดสอบสแกน QR Code ด้วยมือถือ
-1. เชื่อมต่อ Mac และมือถือใน Wi-Fi เดียวกัน
-2. เปิดหน้า `/admin` เลือกสถานที่ แล้วกด **สร้าง QR Code**
-3. ระบบจะใส่ IP ของเครื่องในวง Wi-Fi ให้โดยอัตโนมัติ (เช่น `http://192.168.x.x:8000/place/pu-kaeng-waterfall`)
-4. ใช้กล้องมือถือสแกนหน้าจอได้เลย หรือกดดาวน์โหลดเป็นไฟล์ **PNG (พร้อมชื่อป้าย)** / **SVG** เพื่อนำไปพิมพ์
+## การตั้งค่า Supabase (ฟรีถาวร ไม่ให้ข้อมูลหายบน Render)
+
+1. สมัครและสร้างโปรเจกต์ใหม่ที่ [supabase.com](https://supabase.com)
+2. เปิด **SQL Editor** ใน Supabase แล้วคัดลอกคำสั่งจากไฟล์ [`supabase_schema.sql`](supabase_schema.sql) ไปกด **Run** (จะสร้างตาราง `places`, `place_images` และ Storage Bucket ชื่อ `place-images` ให้อัตโนมัติ)
+3. ไปที่ **Project Settings → API** แล้วคัดลอกค่า:
+   - `Project URL` → ใส่ในตัวแปร `SUPABASE_URL`
+   - `service_role` secret key → ใส่ในตัวแปร `SUPABASE_SERVICE_ROLE_KEY`
+4. นำค่าทั้ง 2 ไปใส่ใน **Environment Variables** ของ Render (แล้วกด Deploy)
+
+## ป้องกัน Supabase หลับ (Keep-Alive ฟรีด้วย GitHub Actions)
+
+โปรเจกต์มีไฟล์ `.github/workflows/keep-alive.yml` ที่คอยยิงเช็ก `/api/places` วันละ 2 รอบให้อัตโนมัติ:
+1. เปิด Repository บน GitHub → **Settings → Secrets and variables → Actions → Variables**
+2. กด **New repository variable**
+3. ตั้งชื่อ `APP_URL` และใส่ URL เว็บ Render ของคุณ (เช่น `https://tourist-qr-code.onrender.com`)

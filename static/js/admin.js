@@ -293,6 +293,50 @@
     }
   }
 
+  async function compressImageFile(file) {
+    if (!file.type.startsWith("image/") || file.type === "image/svg+xml" || file.type === "image/gif") {
+      return file;
+    }
+    const img = await new Promise((resolve, reject) => {
+      const el = new Image();
+      const url = URL.createObjectURL(file);
+      el.onload = () => {
+        URL.revokeObjectURL(url);
+        resolve(el);
+      };
+      el.onerror = (err) => {
+        URL.revokeObjectURL(url);
+        reject(err);
+      };
+      el.src = url;
+    });
+
+    const maxDim = 1600;
+    let { width, height } = img;
+    if (width > maxDim || height > maxDim) {
+      if (width >= height) {
+        height = Math.round((height * maxDim) / width);
+        width = maxDim;
+      } else {
+        width = Math.round((width * maxDim) / height);
+        height = maxDim;
+      }
+    }
+
+    const canvas = document.createElement("canvas");
+    canvas.width = width;
+    canvas.height = height;
+    const ctx = canvas.getContext("2d");
+    ctx.drawImage(img, 0, 0, width, height);
+
+    const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/webp", 0.82));
+    if (!blob || blob.size >= file.size) {
+      return file;
+    }
+    const baseName = file.name.replace(/\.[^.]+$/, "");
+    return new File([blob], `${baseName}.webp`, { type: "image/webp" });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     checkAuthAndBoot();
 
@@ -365,23 +409,36 @@
       if (!selectedPlace) return;
       const input = document.getElementById("photoFiles");
       if (!input.files.length) return;
-      const fd = new FormData();
-      for (const file of input.files) {
-        fd.append("images", file);
-      }
-      const res = await fetch(`/api/admin/places/${selectedPlace.id}/images`, {
-        method: "POST",
-        body: fd,
-      });
-      if (res.ok) {
-        const data = await res.json();
-        selectedPlace.images = (selectedPlace.images || []).concat(data.images || []);
-        input.value = "";
-        renderImages();
-        I18N.showToast(I18N.t("uploadedToast"));
-      } else {
-        const err = await res.json().catch(() => ({}));
-        alert(err.error || "Upload failed");
+      const submitBtn = e.target.querySelector('button[type="submit"]');
+      if (submitBtn) submitBtn.disabled = true;
+
+      try {
+        const fd = new FormData();
+        let rawBytes = 0;
+        let finalBytes = 0;
+        for (const file of input.files) {
+          rawBytes += file.size;
+          const compressed = await compressImageFile(file);
+          finalBytes += compressed.size;
+          fd.append("images", compressed);
+        }
+        const res = await fetch(`/api/admin/places/${selectedPlace.id}/images`, {
+          method: "POST",
+          body: fd,
+        });
+        if (res.ok) {
+          const data = await res.json();
+          selectedPlace.images = (selectedPlace.images || []).concat(data.images || []);
+          input.value = "";
+          renderImages();
+          const savedPct = rawBytes > 0 ? Math.max(0, Math.round((1 - finalBytes / rawBytes) * 100)) : 0;
+          I18N.showToast(`${I18N.t("uploadedToast")} (-${savedPct}% / ${Math.round(finalBytes / 1024)} KB)`);
+        } else {
+          const err = await res.json().catch(() => ({}));
+          alert(err.error || "Upload failed");
+        }
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
       }
     });
 
